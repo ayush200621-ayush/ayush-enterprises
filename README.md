@@ -1,3 +1,5 @@
+![Ayush Enterprises logo](logo.svg)
+
 # Ayush Enterprises — Menswear campaign
 
 Hypothetical Indian menswear brand offering shirts, trousers and casual essentials. Tagline: Dress with confidence.
