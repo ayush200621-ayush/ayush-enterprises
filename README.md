@@ -27,3 +27,5 @@ Week 1: launch and test visuals. Week 2: review clicks and search terms. Week 3:
 Track impressions, clicks, spend, orders and revenue with consent-based analytics. CTR = clicks/impressions; CPC = spend/clicks; CPA = spend/orders; ROAS = revenue/spend. Dashboard data is illustrative, not live.
 
 Open `index.html` to view the campaign dashboard and logo.
+
+[Open interactive KPI dashboard](dashboard.html) — edit campaign figures to calculate CTR, CPC, CPA and ROAS.
