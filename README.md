@@ -31,3 +31,7 @@ Track impressions, clicks, spend, orders and revenue with consent-based analytic
 Open `index.html` to view the campaign dashboard and logo.
 
 [Open interactive KPI dashboard](dashboard.html) — edit campaign figures to calculate CTR, CPC, CPA and ROAS.
+
+## Dashboard preview
+
+[![Campaign dashboard preview](dashboard-preview.svg)](dashboard.html)
